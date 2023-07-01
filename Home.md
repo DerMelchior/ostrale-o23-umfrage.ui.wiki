@@ -6,4 +6,6 @@ Programmierung Oberfläche: ![AZ Projekt nach wakatime](https://wakatime.com/bad
 Programmierung Strucktur: ![AZ Projekt nach wakatime](https://wakatime.com/badge/github/DerMelchior/ostrale-o23-umfrage.structur.svg) 
 
 ***
+###Details
 
+![Details](https://wakatime.com/share/@1743b1e0-91ca-4266-a7e0-fcf4185835e2/e9654223-0aa4-4f26-940e-076ca99a10f3.svg)
